@@ -1,0 +1,40 @@
+.hero-photo {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(13, 16, 13, 0.97) 0%,
+      rgba(13, 16, 13, 0.87) 23%,
+      rgba(13, 16, 13, 0.4) 51%,
+      rgba(13, 16, 13, 0.05) 80%
+    ),
+    linear-gradient(0deg, #10121066, transparent 30%), url("./images/hero.jpg");
+}
+.bento article:nth-child(1) {
+  background-image:
+    linear-gradient(0deg, #0d100df7, transparent 180%),
+    url("./images/sauna.jpg");
+}
+.bento article:nth-child(2) {
+  background-image:
+    linear-gradient(0deg, #0d100df7, #13151135), url("./images/plunge.jpg");
+}
+.bento article:nth-child(3) {
+  background-image:
+    linear-gradient(0deg, #0d100df7, #13151135), url("./images/terrace.jpg");
+}
+.bento article:nth-child(4) {
+  background-image:
+    linear-gradient(0deg, #0d100df7, #13151135), url("./images/tea.jpg");
+}
+.bento article:nth-child(5) {
+  background-image:
+    linear-gradient(0deg, #0d100df7, #13151175), url("./images/ritual.jpg");
+}
+@media (max-width: 700px) {
+  .hero-photo {
+    background-image:
+      linear-gradient(90deg, #0d100dd4, #0d100d2b),
+      linear-gradient(0deg, #0d100dea, transparent 80%),
+      url("./images/hero.jpg");
+  }
+}
